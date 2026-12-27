@@ -14,3 +14,6 @@
 
 img.brand-mark{height:44px;width:42px;border:0;object-fit:contain}
 .brand-light img.brand-mark{height:48px;width:48px;padding:4px;background:#fff;border-radius:50%}
+
+.hero-image{filter:saturate(.95)}
+@media(max-width:680px){.hero-shade{background:linear-gradient(180deg,rgba(9,20,36,.9) 0%,rgba(9,20,36,.72) 55%,rgba(9,20,36,.45) 100%)}}
