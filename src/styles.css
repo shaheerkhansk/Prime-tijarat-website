@@ -24,3 +24,5 @@ img.brand-mark{height:44px;width:42px;border:0;object-fit:contain}
 
 .shot-grid-2{grid-template-columns:repeat(2,1fr)}
 @media(max-width:680px){.shot-grid-2{grid-template-columns:1fr}}
+
+.product-image img[src*="brake-3"]{object-fit:contain;background:#14161c}
