@@ -11,3 +11,16 @@
 @media(max-width:680px){.site-header{height:70px;padding:0 20px}.menu-toggle{display:block}.main-nav{display:none;position:absolute;top:70px;left:0;right:0;background:#fff;padding:18px 22px 25px;box-shadow:0 15px 20px rgba(16,29,50,.1);flex-direction:column;align-items:stretch;gap:0}.main-nav.open{display:flex}.main-nav>a{padding:14px 4px;border-bottom:1px solid var(--line);font-size:13px}.main-nav .nav-cta{margin-top:12px;text-align:center}.hero{height:calc(100svh - 70px);min-height:610px}.hero-content{width:calc(100% - 42px);padding:50px 0 95px}.hero h1{font-size:clamp(44px,12vw,64px);letter-spacing:-2.8px}.hero-content>p:not(.eyebrow){font-size:14px}.hero-foot{font-size:8px;letter-spacing:1px}.section-pad{padding:75px 22px}.intro-copy h2,.section-head h2,.split-copy h2,.two-col h2,.contact-layout h2{font-size:32px;letter-spacing:-1.2px}.product-grid{grid-template-columns:1fr;gap:18px}.product-image{height:230px}.split-section{grid-template-columns:1fr}.split-image{min-height:280px;height:280px}.split-copy{padding:60px 24px}.value-grid{grid-template-columns:1fr;gap:25px}.value-grid article{padding-top:17px}.cta-band{padding:60px 22px;align-items:flex-start;flex-direction:column;gap:25px}.page-hero{padding:75px 22px}.page-hero h1{font-size:43px;letter-spacing:-2px}.page-hero .lead{font-size:14px}.two-col,.contact-layout,.form-section{grid-template-columns:1fr;gap:35px}.industry-grid{grid-template-columns:1fr}.form-row{grid-template-columns:1fr}.footer{padding:55px 22px 22px}.footer-top{grid-template-columns:1fr 1fr;gap:35px 20px}.footer-top>div:first-child{grid-column:1/-1}.footer-bottom{flex-direction:column;line-height:1.6}.floating-quote{right:12px;bottom:12px}.brand-copy strong{font-size:12px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
 .split-image img.real-photo{filter:none}
+
+img.brand-mark{height:44px;width:42px;border:0;object-fit:contain}
+.brand-light img.brand-mark{height:48px;width:48px;padding:4px;background:#fff;border-radius:50%}
+
+.hero-image{filter:saturate(.95)}
+@media(max-width:680px){.hero-shade{background:linear-gradient(180deg,rgba(9,20,36,.9) 0%,rgba(9,20,36,.72) 55%,rgba(9,20,36,.45) 100%)}}
+
+.shot-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:center}
+.shot-grid img{width:100%;display:block}
+@media(max-width:680px){.shot-grid{grid-template-columns:1fr}}
+
+.shot-grid-2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:680px){.shot-grid-2{grid-template-columns:1fr}}

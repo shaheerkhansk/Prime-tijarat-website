@@ -1,6 +1,15 @@
 
 import { BUSINESS } from "./config.js";
 import "./styles.css";
+import logoMark from "./assets/logo-mark.png";
+import heroTins from "./assets/hero-tins.jpg";
+import brake1 from "./assets/brake-1.jpg";
+import brake2 from "./assets/brake-2.jpg";
+import brake3 from "./assets/brake-3.jpg";
+import olive1 from "./assets/olive-1.jpg";
+import olive2 from "./assets/olive-2.jpg";
+import olive3 from "./assets/olive-3.jpg";
+import olive4 from "./assets/olive-4.jpg";
 import goldenTins from "./assets/golden-tins.jpg";
 
 const image = {
@@ -42,12 +51,12 @@ const navItems = [
 
 function link(path,label,cls="") { return `<a class="${cls}" href="#${path}">${label}</a>`; }
 function header(active) {
-  return `<header class="site-header"><a class="brand" href="#/" aria-label="Prime Tijarat home"><span class="brand-mark">PT</span><span class="brand-copy"><strong>PRIME TIJARAT</strong><small>PACKAGING SOLUTIONS</small></span></a>
+  return `<header class="site-header"><a class="brand" href="#/" aria-label="Prime Tijarat home"><img class="brand-mark" src="${logoMark}" alt=""><span class="brand-copy"><strong>PRIME TIJARAT</strong><small>PACKAGING SOLUTIONS</small></span></a>
   <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
   <nav class="main-nav" aria-label="Main navigation">${navItems.map(([n,p])=>link(p,n,active===p?"active":"")).join("")}${link("/quote","Request a quote","nav-cta")}</nav></header>`;
 }
 function footer() {
- return `<footer class="footer"><div class="footer-top"><div><a class="brand brand-light" href="#/"><span class="brand-mark">PT</span><span class="brand-copy"><strong>PRIME TIJARAT</strong><small>PACKAGING SOLUTIONS</small></span></a><p class="footer-note">Your partner in every deal.<br>Business-to-business tin packaging solutions.</p></div><div><h4>Explore</h4>${link("/products","Products")}${link("/food-grade","Food-grade packaging")}${link("/non-food-grade","Non-food-grade packaging")}${link("/custom-packaging","Custom solutions")}</div><div><h4>Company</h4>${link("/about","About us")}${link("/industries","Industries")}${link("/capabilities","Capabilities")}${link("/contact","Contact")}</div><div><h4>Start a conversation</h4><p>${BUSINESS.phoneDisplay}</p><p>${BUSINESS.email}</p><p>${BUSINESS.location}</p>${link("/quote","Request a quotation","footer-link-cta")}</div></div><div class="footer-bottom"><span>© ${new Date().getFullYear()} Prime Tijarat. All rights reserved.</span><span>Manufacturing facility: ${BUSINESS.parentFacility}</span></div></footer>`;
+ return `<footer class="footer"><div class="footer-top"><div><a class="brand brand-light" href="#/"><img class="brand-mark" src="${logoMark}" alt=""><span class="brand-copy"><strong>PRIME TIJARAT</strong><small>PACKAGING SOLUTIONS</small></span></a><p class="footer-note">Your partner in every deal.<br>Business-to-business tin packaging solutions.</p></div><div><h4>Explore</h4>${link("/products","Products")}${link("/food-grade","Food-grade packaging")}${link("/non-food-grade","Non-food-grade packaging")}${link("/custom-packaging","Custom solutions")}</div><div><h4>Company</h4>${link("/about","About us")}${link("/industries","Industries")}${link("/capabilities","Capabilities")}${link("/contact","Contact")}</div><div><h4>Start a conversation</h4><p>${BUSINESS.phoneDisplay}</p><p>${BUSINESS.email}</p><p>${BUSINESS.location}</p>${link("/quote","Request a quotation","footer-link-cta")}</div></div><div class="footer-bottom"><span>© ${new Date().getFullYear()} Prime Tijarat. All rights reserved.</span><span>Manufacturing facility: ${BUSINESS.parentFacility}</span></div></footer>`;
 }
 function shell(path,content) {
  const r=routes[path]||routes["/"];
@@ -64,7 +73,7 @@ function ctaBand(title,desc,button="Start a conversation",href="/quote") {
  return `<section class="cta-band"><div><p class="eyebrow">LET'S BUILD THE RIGHT FIT</p><h2>${title}</h2><p>${desc}</p></div>${link(href,`${button} <span>↗</span>`,"button button-light")}</section>`;
 }
 function home() {
- return `<section class="hero"><div class="hero-image" style="background-image:url('${image.hero}')"></div><div class="hero-shade"></div><div class="hero-content"><p class="eyebrow eyebrow-light">B2B TIN PACKAGING SOLUTIONS · PAKISTAN</p><h1>Packaging that<br><em>carries your brand.</em></h1><p>Thoughtful tin packaging solutions for food, consumer goods and growing businesses.</p><div class="hero-actions">${link("/products","Explore our products","button button-light")}${link("/about","Get to know us","button button-outline")}</div><div class="hero-foot"><span>YOUR PARTNER IN EVERY DEAL.</span><span>01 — PACKAGING SOLUTIONS</span></div></div></section>
+ return `<section class="hero"><div class="hero-image" style="background-image:url('${heroTins}')"></div><div class="hero-shade"></div><div class="hero-content"><p class="eyebrow eyebrow-light">B2B TIN PACKAGING SOLUTIONS · PAKISTAN</p><h1>Packaging that<br><em>carries your brand.</em></h1><p>Thoughtful tin packaging solutions for food, consumer goods and growing businesses.</p><div class="hero-actions">${link("/products","Explore our products","button button-light")}${link("/about","Get to know us","button button-outline")}</div><div class="hero-foot"><span>YOUR PARTNER IN EVERY DEAL.</span><span>01 — PACKAGING SOLUTIONS</span></div></div></section>
  <section class="intro-section section-pad"><div class="intro-label"><span class="eyebrow">PRIME TIJARAT</span><span class="vertical-line"></span><span class="muted">A packaging partner</span></div><div class="intro-copy"><h2>Good packaging does more than contain a product. <em>It represents it.</em></h2><p>Prime Tijarat supplies tin packaging solutions to businesses across Pakistan. From everyday product requirements to custom printed formats, we help you explore packaging options that make sense for your product and your brand.</p>${link("/about","Discover Prime Tijarat ↗","text-link")}</div></section>
  <section class="section-pad soft-section">${sectionHead("OUR SOLUTIONS","A format for every product conversation.","Explore our packaging categories and tell us what you need to pack.")}${cardGrid(products.slice(0,3))}<div class="section-bottom">${link("/products","View all product categories ↗","text-link")}</div></section>
  <section class="split-section"><div class="split-image"><img class="real-photo" src="${goldenTins}" alt="Gold-finish round tin containers on a table" loading="lazy"></div><div class="split-copy"><p class="eyebrow">THE RIGHT SPECIFICATION MATTERS</p><h2>Food-grade or non-food-grade? Start with the product.</h2><p>Packaging selection depends on what goes inside, how it is filled, stored and transported. Our team can help you begin with the right questions.</p><div class="split-links">${link("/food-grade","Explore food-grade packaging ↗","text-link")}${link("/non-food-grade","Explore non-food-grade packaging ↗","text-link")}</div></div></section>
@@ -82,11 +91,11 @@ function productsPage() {
 function foodPage() {
  return `${pageHero("FOOD-GRADE PACKAGING","The right food packaging starts with the right questions.","Discuss the product, contents, filling process and storage requirements before confirming a packaging specification.",image.food)}
  <section class="section-pad two-col"><div>${sectionHead("FOOD APPLICATIONS","Tin packaging for food businesses.")}</div><div class="prose"><p>Prime Tijarat supplies tin packaging options for food-related applications including edible oils, ghee, dry fruits, powdered milk, cakes and other food products.</p><p>Food contact suitability is specification-dependent. Material grade, internal coating, seams, closures, filling process and intended storage conditions must be assessed before a container is selected.</p><p>Do not assume that every tin container is suitable for every food product. Share your application with us so the relevant requirements can be discussed and verified.</p></div></section>
- <section class="soft-section section-pad">${sectionHead("PRODUCT CATEGORIES","Explore food packaging applications.")}${cardGrid(products.filter(p=>["Food packaging","Oil packaging"].includes(p.category)))}</section>${ctaBand("Tell us what goes inside.","Share your product and intended use so we can discuss suitable packaging options.")}`;
+ <section class="soft-section section-pad">${sectionHead("PRODUCT CATEGORIES","Explore food packaging applications.")}${cardGrid(products.filter(p=>["Food packaging","Oil packaging"].includes(p.category)))}</section><section class="section-pad">${sectionHead("OLIVE OIL TINS","Formats for olive and edible oils.","Brand names are blurred. Some images are illustrative; confirm sizes and specifications with our team.")}<div class="shot-grid shot-grid-2">${[olive1,olive2,olive3,olive4].map((src,i)=>`<img src="${src}" alt="Olive oil tin format ${i+1}" loading="lazy">`).join("")}</div></section>${ctaBand("Tell us what goes inside.","Share your product and intended use so we can discuss suitable packaging options.")}`;
 }
 function nonFoodPage() {
  return `${pageHero("NON-FOOD-GRADE PACKAGING","Purpose-built packaging beyond food.","Tin packaging options for selected non-food product categories, with format and finish shaped around the application.",image.soap)}
- <section class="section-pad two-col"><div>${sectionHead("NON-FOOD APPLICATIONS","A different product. A different packaging brief.")}</div><div class="prose"><p>Non-food tin packaging can serve a wide range of product and presentation needs. Prime Tijarat works with businesses exploring tins for soap, wax and selected general-purpose applications.</p><p>Compatibility depends on the contents and conditions of use. Chemical interaction, corrosion resistance, closure requirements and handling should be reviewed before finalizing a specification.</p><p>Share the product details and we can help identify what needs to be considered.</p></div></section>${ctaBand("Have a non-food packaging requirement?","Let's discuss the product, format, quantity and finish.")}`;
+ <section class="section-pad two-col"><div>${sectionHead("NON-FOOD APPLICATIONS","A different product. A different packaging brief.")}</div><div class="prose"><p>Non-food tin packaging can serve a wide range of product and presentation needs. Prime Tijarat works with businesses exploring tins for soap, wax and selected general-purpose applications.</p><p>Compatibility depends on the contents and conditions of use. Chemical interaction, corrosion resistance, closure requirements and handling should be reviewed before finalizing a specification.</p><p>Share the product details and we can help identify what needs to be considered.</p></div></section><section class="section-pad">${sectionHead("BRAKE FLUID PACKAGING","Dome-top tins for brake fluid.","Custom printed formats. Designs shown are for illustration; confirm sizes and specifications with our team.")}<div class="shot-grid">${[brake1,brake2,brake3].map((src,i)=>`<img src="${src}" alt="Brake fluid tin design ${i+1}" loading="lazy">`).join("")}</div></section>${ctaBand("Have a non-food packaging requirement?","Let's discuss the product, format, quantity and finish.")}`;
 }
 function customPage() {
  return `${pageHero("CUSTOM PACKAGING","Make the packaging recognizably yours.","Explore custom tin packaging options shaped around your product dimensions, brand artwork and order requirements.",image.tins)}
@@ -151,3 +160,5 @@ function currentPath(){const p=location.hash.replace(/^#/,"");return routes[p]?p
 window.addEventListener("hashchange",()=>renderPage(currentPath()));
 if(!location.hash) history.replaceState(null,"",`${location.pathname}#/`);
 renderPage(currentPath());
+
+document.head.insertAdjacentHTML("beforeend",`<link rel="icon" type="image/png" href="${logoMark}">`);
