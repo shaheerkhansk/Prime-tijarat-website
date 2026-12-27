@@ -10,6 +10,14 @@ import olive1 from "./assets/olive-1.jpg";
 import olive2 from "./assets/olive-2.jpg";
 import olive3 from "./assets/olive-3.jpg";
 import olive4 from "./assets/olive-4.jpg";
+import fDrOrange from "./assets/food-dr-orange.jpg";
+import fGhee from "./assets/food-ghee.jpg";
+import fDrBlue from "./assets/food-dr-blue.jpg";
+import fPropre from "./assets/food-propre.jpg";
+import fOats from "./assets/food-oats.jpg";
+import fGheePair from "./assets/food-ghee-pair.jpg";
+import fHoney from "./assets/food-honey.jpg";
+import fPanjeeri from "./assets/food-panjeeri.jpg";
 import goldenTins from "./assets/golden-tins.jpg";
 
 const image = {
@@ -24,7 +32,7 @@ const image = {
 };
 
 const products = [
-  { title:"Food-grade tin containers", category:"Food packaging", text:"Tin packaging options for products where material selection and intended use matter.", image:goldenTins, href:"/food-grade" },
+  { title:"Food-grade tin containers", category:"Food packaging", text:"Tin packaging options for products where material selection and intended use matter.", image:fDrOrange, image2:fGhee, href:"/food-grade" },
   { title:"Non-food-grade tin containers", category:"General packaging", text:"Packaging solutions for wax, soap, personal care and selected industrial applications.", image:brake3, href:"/non-food-grade" },
   { title:"Olive oil & edible oil tins", category:"Oil packaging", text:"A range of tin formats for olive oil, ghee and other edible oil products.", image:olive1, href:"/olive-oil" },
   { title:"Dry fruit & confectionery tins", category:"Food packaging", text:"Distinctive metal packaging for dry fruits, sweets, cakes and specialty foods.", image:image.dryfruit, href:"/products" },
@@ -68,7 +76,7 @@ function pageHero(eyebrow,title,desc,photo="") {
 }
 function sectionHead(kicker,title,desc="") { return `<div class="section-head"><p class="eyebrow">${kicker}</p><h2>${title}</h2>${desc?`<p>${desc}</p>`:""}</div>`; }
 function cardGrid(items) {
- return `<div class="product-grid">${items.map(p=>`<a class="product-card" href="#${p.href}"><div class="product-image"><img src="${p.image}" alt="${p.title}" loading="lazy"></div><div class="product-card-body"><span class="card-kicker">${p.category}</span><h3>${p.title}</h3><p>${p.text}</p><span class="text-link">Explore solution <b>↗</b></span></div></a>`).join("")}</div>`;
+ return `<div class="product-grid">${items.map(p=>`<a class="product-card" href="#${p.href}"><div class="product-image${p.image2?" duo":""}"><img src="${p.image}" alt="${p.title}" loading="lazy">${p.image2?`<img src="${p.image2}" alt="${p.title}" loading="lazy">`:""}</div><div class="product-card-body"><span class="card-kicker">${p.category}</span><h3>${p.title}</h3><p>${p.text}</p><span class="text-link">Explore solution <b>↗</b></span></div></a>`).join("")}</div>`;
 }
 function ctaBand(title,desc,button="Start a conversation",href="/quote") {
  return `<section class="cta-band"><div><p class="eyebrow">LET'S BUILD THE RIGHT FIT</p><h2>${title}</h2><p>${desc}</p></div>${link(href,`${button} <span>↗</span>`,"button button-light")}</section>`;
@@ -95,7 +103,7 @@ function olivePage() {
 function foodPage() {
  return `${pageHero("FOOD-GRADE PACKAGING","The right food packaging starts with the right questions.","Discuss the product, contents, filling process and storage requirements before confirming a packaging specification.",image.food)}
  <section class="section-pad two-col"><div>${sectionHead("FOOD APPLICATIONS","Tin packaging for food businesses.")}</div><div class="prose"><p>Prime Tijarat supplies tin packaging options for food-related applications including edible oils, ghee, dry fruits, powdered milk, cakes and other food products.</p><p>Food contact suitability is specification-dependent. Material grade, internal coating, seams, closures, filling process and intended storage conditions must be assessed before a container is selected.</p><p>Do not assume that every tin container is suitable for every food product. Share your application with us so the relevant requirements can be discussed and verified.</p></div></section>
- <section class="soft-section section-pad">${sectionHead("PRODUCT CATEGORIES","Explore food packaging applications.")}${cardGrid(products.filter(p=>["Food packaging","Oil packaging"].includes(p.category)))}</section><section class="section-pad">${sectionHead("OLIVE OIL TINS","Formats for olive and edible oils.","Brand names are blurred. Some images are illustrative; confirm sizes and specifications with our team.")}<div class="shot-grid shot-grid-2">${[olive1,olive2,olive3,olive4].map((src,i)=>`<img src="${src}" alt="Olive oil tin format ${i+1}" loading="lazy">`).join("")}</div></section>${ctaBand("Tell us what goes inside.","Share your product and intended use so we can discuss suitable packaging options.")}`;
+ <section class="soft-section section-pad">${sectionHead("PRODUCT CATEGORIES","Explore food packaging applications.")}${cardGrid(products.filter(p=>["Food packaging","Oil packaging"].includes(p.category)))}</section><section class="section-pad">${sectionHead("FOOD TINS","Milk, ghee and dry food formats.","Brand names are blurred. Some images are illustrative; confirm sizes and specifications with our team.")}<div class="shot-grid shot-grid-2">${[fDrOrange,fGhee,fDrBlue,fPropre,fOats,fGheePair,fHoney,fPanjeeri,goldenTins].map((src,i)=>`<img src="${src}" alt="Food tin format ${i+1}" loading="lazy">`).join("")}</div></section><section class="section-pad">${sectionHead("OLIVE OIL TINS","Formats for olive and edible oils.","Brand names are blurred. Some images are illustrative; confirm sizes and specifications with our team.")}<div class="shot-grid shot-grid-2">${[olive1,olive2,olive3,olive4].map((src,i)=>`<img src="${src}" alt="Olive oil tin format ${i+1}" loading="lazy">`).join("")}</div></section>${ctaBand("Tell us what goes inside.","Share your product and intended use so we can discuss suitable packaging options.")}`;
 }
 function nonFoodPage() {
  return `${pageHero("NON-FOOD-GRADE PACKAGING","Purpose-built packaging beyond food.","Tin packaging options for selected non-food product categories, with format and finish shaped around the application.",image.soap)}
