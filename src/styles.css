@@ -17,3 +17,7 @@ img.brand-mark{height:44px;width:42px;border:0;object-fit:contain}
 
 .hero-image{filter:saturate(.95)}
 @media(max-width:680px){.hero-shade{background:linear-gradient(180deg,rgba(9,20,36,.9) 0%,rgba(9,20,36,.72) 55%,rgba(9,20,36,.45) 100%)}}
+
+.shot-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:center}
+.shot-grid img{width:100%;display:block}
+@media(max-width:680px){.shot-grid{grid-template-columns:1fr}}

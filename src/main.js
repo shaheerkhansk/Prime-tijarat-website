@@ -3,6 +3,9 @@ import { BUSINESS } from "./config.js";
 import "./styles.css";
 import logoMark from "./assets/logo-mark.png";
 import heroTins from "./assets/hero-tins.jpg";
+import brake1 from "./assets/brake-1.jpg";
+import brake2 from "./assets/brake-2.jpg";
+import brake3 from "./assets/brake-3.jpg";
 import goldenTins from "./assets/golden-tins.jpg";
 
 const image = {
@@ -88,7 +91,7 @@ function foodPage() {
 }
 function nonFoodPage() {
  return `${pageHero("NON-FOOD-GRADE PACKAGING","Purpose-built packaging beyond food.","Tin packaging options for selected non-food product categories, with format and finish shaped around the application.",image.soap)}
- <section class="section-pad two-col"><div>${sectionHead("NON-FOOD APPLICATIONS","A different product. A different packaging brief.")}</div><div class="prose"><p>Non-food tin packaging can serve a wide range of product and presentation needs. Prime Tijarat works with businesses exploring tins for soap, wax and selected general-purpose applications.</p><p>Compatibility depends on the contents and conditions of use. Chemical interaction, corrosion resistance, closure requirements and handling should be reviewed before finalizing a specification.</p><p>Share the product details and we can help identify what needs to be considered.</p></div></section>${ctaBand("Have a non-food packaging requirement?","Let's discuss the product, format, quantity and finish.")}`;
+ <section class="section-pad two-col"><div>${sectionHead("NON-FOOD APPLICATIONS","A different product. A different packaging brief.")}</div><div class="prose"><p>Non-food tin packaging can serve a wide range of product and presentation needs. Prime Tijarat works with businesses exploring tins for soap, wax and selected general-purpose applications.</p><p>Compatibility depends on the contents and conditions of use. Chemical interaction, corrosion resistance, closure requirements and handling should be reviewed before finalizing a specification.</p><p>Share the product details and we can help identify what needs to be considered.</p></div></section><section class="section-pad">${sectionHead("BRAKE FLUID PACKAGING","Dome-top tins for brake fluid.","Custom printed formats. Designs shown are for illustration; confirm sizes and specifications with our team.")}<div class="shot-grid">${[brake1,brake2,brake3].map((src,i)=>`<img src="${src}" alt="Brake fluid tin design ${i+1}" loading="lazy">`).join("")}</div></section>${ctaBand("Have a non-food packaging requirement?","Let's discuss the product, format, quantity and finish.")}`;
 }
 function customPage() {
  return `${pageHero("CUSTOM PACKAGING","Make the packaging recognizably yours.","Explore custom tin packaging options shaped around your product dimensions, brand artwork and order requirements.",image.tins)}
