@@ -18,6 +18,9 @@ import fOats from "./assets/food-oats.jpg";
 import fGheePair from "./assets/food-ghee-pair.jpg";
 import fHoney from "./assets/food-honey.jpg";
 import fPanjeeri from "./assets/food-panjeeri.jpg";
+import dryPoster from "./assets/dry-poster.jpg";
+import dryPrinted from "./assets/dry-printed.jpg";
+import dryPlain from "./assets/dry-plain.jpg";
 import goldenTins from "./assets/golden-tins.jpg";
 
 const image = {
@@ -35,7 +38,7 @@ const products = [
   { title:"Food-grade tin containers", category:"Food packaging", text:"Tin packaging options for products where material selection and intended use matter.", image:fDrOrange, image2:fGhee, href:"/food-grade" },
   { title:"Non-food-grade tin containers", category:"General packaging", text:"Packaging solutions for wax, soap, personal care and selected industrial applications.", image:brake3, href:"/non-food-grade" },
   { title:"Olive oil & edible oil tins", category:"Oil packaging", text:"A range of tin formats for olive oil, ghee and other edible oil products.", image:olive1, href:"/olive-oil" },
-  { title:"Dry fruit & confectionery tins", category:"Food packaging", text:"Distinctive metal packaging for dry fruits, sweets, cakes and specialty foods.", image:image.dryfruit, href:"/products" },
+  { title:"Dry fruit & confectionery tins", category:"Food packaging", text:"Distinctive metal packaging for dry fruits, sweets, cakes and specialty foods.", image:dryPrinted, href:"/dry-fruit" },
   { title:"Powdered milk packaging", category:"Food packaging", text:"Tin packaging options for powdered milk and other dry food products.", image:image.milk, href:"/food-grade" },
   { title:"Custom printed tins", category:"Custom solutions", text:"Printed packaging developed around your product, dimensions and brand artwork.", image:image.tins, href:"/custom-packaging" }
 ];
@@ -47,6 +50,7 @@ const routes = {
   "/food-grade": { title:"Food-grade packaging begins with the right specification.", desc:"Discuss your product, filling process and packaging requirements with our team.", render:foodPage },
   "/non-food-grade": { title:"Packaging for products beyond the pantry.", desc:"Tin packaging options for soap, wax and selected non-food applications.", render:nonFoodPage },
   "/olive-oil": { title:"Olive oil & edible oil tins.", desc:"More tin formats for olive and edible oils.", render:olivePage },
+  "/dry-fruit": { title:"Dry fruit & confectionery tins.", desc:"Round tins for dry fruits, sweets and gifts.", render:dryFruitPage },
   "/custom-packaging": { title:"Your product. Your dimensions. Your identity.", desc:"Explore custom tin packaging and printed solutions for your brand.", render:customPage },
   "/industries": { title:"Serving brands across product categories.", desc:"Packaging conversations shaped around the product being packed and the market it serves.", render:industriesPage },
   "/capabilities": { title:"Manufacturing experience. Practical solutions.", desc:"A closer look at the packaging capabilities and production context behind Prime Tijarat.", render:capabilitiesPage },
@@ -99,6 +103,9 @@ function productsPage() {
 }
 function olivePage() {
  return `${pageHero("EDIBLE OIL PACKAGING","Olive oil & edible oil tins.","More tin formats for olive and edible oils. Brand names are blurred; confirm sizes and specifications with our team.")}<section class="section-pad"><div class="shot-grid">${[olive2,olive4,olive3].map((src,i)=>`<img src="${src}" alt="Olive oil tin format ${i+1}" loading="lazy">`).join("")}</div></section>${ctaBand("Need tins for your oil?","Share your size and quantity and request a quotation.")}`;
+}
+function dryFruitPage() {
+ return `${pageHero("GIFTS & CONFECTIONERY","Dry fruit & confectionery tins.","Round tins for dry fruits, sweets, announcements and gifting, plain or with custom stickers and printing.")}<section class="section-pad"><div class="shot-grid">${[dryPoster,dryPrinted,dryPlain].map((src,i)=>`<img src="${src}" alt="Dry fruit and gift tin ${i+1}" loading="lazy">`).join("")}</div></section>${ctaBand("Planning gift tins?","Share your occasion, design and quantity and request a quotation.")}`;
 }
 function foodPage() {
  return `${pageHero("FOOD-GRADE PACKAGING","The right food packaging starts with the right questions.","Discuss the product, contents, filling process and storage requirements before confirming a packaging specification.",image.food)}
