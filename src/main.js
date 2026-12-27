@@ -1,6 +1,7 @@
 
 import { BUSINESS } from "./config.js";
 import "./styles.css";
+import logoMark from "./assets/logo-mark.png";
 import goldenTins from "./assets/golden-tins.jpg";
 
 const image = {
@@ -42,12 +43,12 @@ const navItems = [
 
 function link(path,label,cls="") { return `<a class="${cls}" href="#${path}">${label}</a>`; }
 function header(active) {
-  return `<header class="site-header"><a class="brand" href="#/" aria-label="Prime Tijarat home"><span class="brand-mark">PT</span><span class="brand-copy"><strong>PRIME TIJARAT</strong><small>PACKAGING SOLUTIONS</small></span></a>
+  return `<header class="site-header"><a class="brand" href="#/" aria-label="Prime Tijarat home"><img class="brand-mark" src="${logoMark}" alt=""><span class="brand-copy"><strong>PRIME TIJARAT</strong><small>PACKAGING SOLUTIONS</small></span></a>
   <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
   <nav class="main-nav" aria-label="Main navigation">${navItems.map(([n,p])=>link(p,n,active===p?"active":"")).join("")}${link("/quote","Request a quote","nav-cta")}</nav></header>`;
 }
 function footer() {
- return `<footer class="footer"><div class="footer-top"><div><a class="brand brand-light" href="#/"><span class="brand-mark">PT</span><span class="brand-copy"><strong>PRIME TIJARAT</strong><small>PACKAGING SOLUTIONS</small></span></a><p class="footer-note">Your partner in every deal.<br>Business-to-business tin packaging solutions.</p></div><div><h4>Explore</h4>${link("/products","Products")}${link("/food-grade","Food-grade packaging")}${link("/non-food-grade","Non-food-grade packaging")}${link("/custom-packaging","Custom solutions")}</div><div><h4>Company</h4>${link("/about","About us")}${link("/industries","Industries")}${link("/capabilities","Capabilities")}${link("/contact","Contact")}</div><div><h4>Start a conversation</h4><p>${BUSINESS.phoneDisplay}</p><p>${BUSINESS.email}</p><p>${BUSINESS.location}</p>${link("/quote","Request a quotation","footer-link-cta")}</div></div><div class="footer-bottom"><span>© ${new Date().getFullYear()} Prime Tijarat. All rights reserved.</span><span>Manufacturing facility: ${BUSINESS.parentFacility}</span></div></footer>`;
+ return `<footer class="footer"><div class="footer-top"><div><a class="brand brand-light" href="#/"><img class="brand-mark" src="${logoMark}" alt=""><span class="brand-copy"><strong>PRIME TIJARAT</strong><small>PACKAGING SOLUTIONS</small></span></a><p class="footer-note">Your partner in every deal.<br>Business-to-business tin packaging solutions.</p></div><div><h4>Explore</h4>${link("/products","Products")}${link("/food-grade","Food-grade packaging")}${link("/non-food-grade","Non-food-grade packaging")}${link("/custom-packaging","Custom solutions")}</div><div><h4>Company</h4>${link("/about","About us")}${link("/industries","Industries")}${link("/capabilities","Capabilities")}${link("/contact","Contact")}</div><div><h4>Start a conversation</h4><p>${BUSINESS.phoneDisplay}</p><p>${BUSINESS.email}</p><p>${BUSINESS.location}</p>${link("/quote","Request a quotation","footer-link-cta")}</div></div><div class="footer-bottom"><span>© ${new Date().getFullYear()} Prime Tijarat. All rights reserved.</span><span>Manufacturing facility: ${BUSINESS.parentFacility}</span></div></footer>`;
 }
 function shell(path,content) {
  const r=routes[path]||routes["/"];
@@ -151,3 +152,5 @@ function currentPath(){const p=location.hash.replace(/^#/,"");return routes[p]?p
 window.addEventListener("hashchange",()=>renderPage(currentPath()));
 if(!location.hash) history.replaceState(null,"",`${location.pathname}#/`);
 renderPage(currentPath());
+
+document.head.insertAdjacentHTML("beforeend",`<link rel="icon" type="image/png" href="${logoMark}">`);
