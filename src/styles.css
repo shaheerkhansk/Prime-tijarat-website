@@ -44,3 +44,33 @@ img.brand-mark{height:44px;width:42px;border:0;object-fit:contain}
 @media(max-width:680px){.moq-table td[data-label]::before{content:attr(data-label) " MOQ: ";color:#778394}}
 
 .moq-note{margin-top:22px;padding:16px 18px;background:#fff;border-left:4px solid #128c4b;line-height:1.7}
+
+/* Silky dark theme */
+:root{--ink:#eef2f8;--muted:#a9b5c9;--line:rgba(196,210,232,.14);--soft:#0d1628;--paper:#111c31;--sheen:linear-gradient(135deg,#f7f9fc 0%,#b9c6da 45%,#eef2f8 70%,#9fb0c9 100%)}
+html{background:#080e1c}
+body{background:radial-gradient(1100px 700px at 85% 0%,rgba(62,96,160,.22),transparent 60%),radial-gradient(900px 700px at 0% 45%,rgba(44,70,128,.18),transparent 60%),#080e1c;color:var(--ink)}
+.site-header{background:rgba(8,14,28,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand,.text-link,.product-card{color:var(--ink)}
+.brand-copy small{color:#a9b5c9}
+img.brand-mark{background:#f4f6fa;border-radius:50%;padding:3px;height:44px;width:44px}
+.main-nav>a{color:#b9c5d8}.main-nav>a:hover,.main-nav>a.active{color:#fff}
+.menu-toggle span{background:#eef2f8}
+.main-nav .nav-cta,.button-dark{background:var(--sheen);color:#0b1426}
+.button-dark:hover{background:#fff}
+.soft-section,.page-hero{background:linear-gradient(160deg,#101b31,#0a1222 60%,#0e1930)}
+.page-hero.with-photo{background:#0a1222}
+.product-card,.moq-note{background:linear-gradient(160deg,#15223b,#0f1a2e)}
+.product-item{border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 18px 45px rgba(0,0,0,.35)}
+.product-card:hover{box-shadow:none;transform:none}
+.product-image{background:#14213a}
+.shot-grid img,.size-wrap,.moq-table{border-radius:14px}
+.section-head h2,.intro-copy h2,.two-col h2,.contact-layout h2,.form-intro h2,.page-hero h1,.hero h1{background:var(--sheen);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.06em}
+.hero h1 em,.intro-copy h2 em{-webkit-text-fill-color:#9fb2d1}
+.inquiry-form label{color:#c6d0e0}
+.inquiry-form input,.inquiry-form textarea,.inquiry-form select{background:#111c31;border-color:var(--line);color:var(--ink)}
+.form-status{color:#8fd6a8}
+.size-table th,.size-table td{border-color:var(--line)}
+.floating-quote{background:var(--sheen);color:#0b1426;border-radius:999px}
+.button{border-radius:999px}
+.footer{background:#060b16}
+@media(max-width:680px){.main-nav{background:#0c1528}.size-table tr{border-color:var(--line)}}
