@@ -35,3 +35,5 @@ img.brand-mark{height:44px;width:42px;border:0;object-fit:contain}
 @media(max-width:680px){.size-table thead{display:none}.size-table tr{display:block;padding:14px 0;border-bottom:1px solid #d8dde5}.size-table th,.size-table td{display:block;border:0;padding:2px 0}}
 
 .product-image img[src*="milk-tin"]{object-fit:contain;background:#f4f8fc}
+
+@media(max-width:680px){.brand-copy small{font-size:7px;letter-spacing:.06em;white-space:nowrap}}
