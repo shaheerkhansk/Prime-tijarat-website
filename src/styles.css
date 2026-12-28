@@ -42,3 +42,5 @@ img.brand-mark{height:44px;width:42px;border:0;object-fit:contain}
 .product-item .product-card{flex:1}
 .wa-quote{display:block;text-align:center;padding:14px;background:#128c4b;color:#fff;font-weight:700;font-size:13px}
 @media(max-width:680px){.moq-table td[data-label]::before{content:attr(data-label) " MOQ: ";color:#778394}}
+
+.moq-note{margin-top:22px;padding:16px 18px;background:#fff;border-left:4px solid #128c4b;line-height:1.7}
