@@ -37,3 +37,8 @@ img.brand-mark{height:44px;width:42px;border:0;object-fit:contain}
 .product-image img[src*="milk-tin"]{object-fit:contain;background:#f4f8fc}
 
 @media(max-width:680px){.brand-copy small{font-size:7px;letter-spacing:.06em;white-space:nowrap}}
+
+.product-item{display:flex;flex-direction:column;min-width:0}
+.product-item .product-card{flex:1}
+.wa-quote{display:block;text-align:center;padding:14px;background:#128c4b;color:#fff;font-weight:700;font-size:13px}
+@media(max-width:680px){.moq-table td[data-label]::before{content:attr(data-label) " MOQ: ";color:#778394}}
