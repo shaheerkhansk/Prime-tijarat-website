@@ -22,6 +22,7 @@ import dryPoster from "./assets/dry-poster.jpg";
 import dryPrinted from "./assets/dry-printed.jpg";
 import dryPlain from "./assets/dry-plain.jpg";
 import milkTin from "./assets/milk-tin.jpg";
+import customPrinted from "./assets/custom-printed.jpg";
 import goldenTins from "./assets/golden-tins.jpg";
 
 const image = {
@@ -41,7 +42,7 @@ const products = [
   { title:"Olive oil & edible oil tins", category:"Oil packaging", text:"A range of tin formats for olive oil, ghee and other edible oil products.", image:olive1, href:"/olive-oil" },
   { title:"Dry fruit & confectionery tins", category:"Food packaging", text:"Distinctive metal packaging for dry fruits, sweets, cakes and specialty foods.", image:dryPrinted, href:"/dry-fruit" },
   { title:"Powdered milk packaging", category:"Food packaging", text:"Tin packaging options for powdered milk and other dry food products. Sample label design shown; we supply the tins.", image:milkTin, href:"/food-grade" },
-  { title:"Custom printed tins", category:"Custom solutions", text:"Printed packaging developed around your product, dimensions and brand artwork.", image:fHoney, href:"/custom-packaging" }
+  { title:"Custom printed tins", category:"Custom solutions", text:"Printed packaging developed around your product, dimensions and brand artwork.", image:customPrinted, href:"/custom-packaging" }
 ];
 
 const routes = {
@@ -118,7 +119,7 @@ function nonFoodPage() {
  <section class="section-pad two-col"><div>${sectionHead("NON-FOOD APPLICATIONS","A different product. A different packaging brief.")}</div><div class="prose"><p>Non-food tin packaging can serve a wide range of product and presentation needs. Prime Tijarat works with businesses exploring tins for soap, wax and selected general-purpose applications.</p><p>Compatibility depends on the contents and conditions of use. Chemical interaction, corrosion resistance, closure requirements and handling should be reviewed before finalizing a specification.</p><p>Share the product details and we can help identify what needs to be considered.</p></div></section><section class="section-pad">${sectionHead("BRAKE FLUID PACKAGING","Dome-top tins for brake fluid.","Custom printed formats. Designs shown are for illustration; confirm sizes and specifications with our team.")}<div class="shot-grid">${[brake1,brake2,brake3].map((src,i)=>`<img src="${src}" alt="Brake fluid tin design ${i+1}" loading="lazy">`).join("")}</div></section>${ctaBand("Have a non-food packaging requirement?","Let's discuss the product, format, quantity and finish.")}`;
 }
 function customPage() {
- return `${pageHero("CUSTOM PACKAGING","Make the packaging recognizably yours.","Explore custom tin packaging options shaped around your product dimensions, brand artwork and order requirements.",fHoney)}
+ return `${pageHero("CUSTOM PACKAGING","Make the packaging recognizably yours.","Explore custom tin packaging options shaped around your product dimensions, brand artwork and order requirements.",customPrinted)}
  <section class="section-pad two-col"><div>${sectionHead("CUSTOM SOLUTIONS","From a packaging brief to a considered format.")}</div><div class="prose"><p>Custom packaging can involve dimensions, container shape, printing, finish, closure and other product-specific requirements. Feasibility depends on the design, tooling, materials, production method and order quantity.</p><p>For a useful first discussion, share your reference images or artwork, target dimensions, expected quantity and intended product. We can then identify the information needed for a quotation.</p></div></section>
  <section class="soft-section section-pad">${sectionHead("WHAT TO SHARE","A stronger brief makes a better starting point.")}<div class="value-grid"><article><span>01</span><h3>Product & use</h3><p>What will the container hold? How will it be filled and used?</p></article><article><span>02</span><h3>Size & quantity</h3><p>Share target dimensions and estimated order volume.</p></article><article><span>03</span><h3>Artwork & references</h3><p>Provide design files, sketches or examples of the finish you want.</p></article></div></section>${ctaBand("Have a custom idea?","Send us your brief and reference artwork.","Request a custom quote")}`;
 }
