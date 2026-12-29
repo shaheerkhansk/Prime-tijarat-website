@@ -74,6 +74,99 @@ img.brand-mark{background:#f4f6fa;border-radius:50%;padding:3px;height:44px;widt
 .button{border-radius:999px}
 .footer{background:#060b16}
 @media(max-width:680px){.main-nav{background:#0c1528}.size-table tr{border-color:var(--line)}}
+
+/* PRIME TIJARAT — PREMIUM REFINEMENT */
+
+/* Cleaner typography */
+body {
+  letter-spacing: -0.15px;
+}
+
+.hero h1 {
+  max-width: 900px;
+  line-height: 1.08;
+  letter-spacing: -3.5px;
+}
+
+.section-head h2,
+.intro-copy h2,
+.two-col h2,
+.contact-layout h2,
+.form-intro h2 {
+  background: none;
+  -webkit-text-fill-color: #eef2f8;
+  color: #eef2f8;
+  letter-spacing: -1.8px;
+}
+
+/* Premium product photography */
+.product-image {
+  height: 290px;
+  background: #111c31;
+}
+
+.product-image img {
+  transition: transform .7s cubic-bezier(.2,.7,.2,1);
+}
+
+.product-card:hover .product-image img {
+  transform: scale(1.035);
+}
+
+/* Cleaner cards */
+.product-item {
+  border-radius: 10px;
+  box-shadow: none;
+  border: 1px solid rgba(196,210,232,.12);
+}
+
+.product-card {
+  background: #101b30;
+}
+
+.product-card-body {
+  padding: 27px;
+}
+
+/* More breathing space */
+.section-pad {
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+
+/* Refined buttons */
+.button {
+  transition: all .3s ease;
+}
+
+.button-dark {
+  background: #eef2f8;
+  color: #101d32;
+}
+
+.button-dark:hover {
+  background: #cbd5e1;
+}
+
+/* Mobile refinement */
+@media(max-width:680px) {
+  .hero h1 {
+    letter-spacing: -2px;
+  }
+
+  .product-image {
+    height: 260px;
+  }
+
+  .section-pad {
+    padding-top: 78px;
+    padding-bottom: 78px;
+  }
+
+  .product-card-body {
+    padding: 22px;
+  }
+}
 /* About hero: tins sit on the right of the photo */
 .page-hero.about-hero{min-height:560px;display:flex;align-items:center}
 .page-hero.about-hero .page-hero-inner{width:100%}
