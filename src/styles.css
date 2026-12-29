@@ -74,3 +74,10 @@ img.brand-mark{background:#f4f6fa;border-radius:50%;padding:3px;height:44px;widt
 .button{border-radius:999px}
 .footer{background:#060b16}
 @media(max-width:680px){.main-nav{background:#0c1528}.size-table tr{border-color:var(--line)}}
+/* About hero: tins sit on the right of the photo */
+.page-hero.about-hero{min-height:560px;display:flex;align-items:center}
+.page-hero.about-hero .page-hero-inner{width:100%}
+.page-hero.about-hero h1{max-width:640px}
+.page-hero.about-hero .lead{max-width:480px}
+.page-hero.with-photo.about-hero:before{background:linear-gradient(90deg,rgba(10,22,39,.75),rgba(10,22,39,.35) 45%,transparent 65%),var(--hero-image) right center/cover}
+@media(max-width:680px){.page-hero.about-hero{display:block;min-height:0;padding-bottom:300px}.page-hero.with-photo.about-hero:before{background:linear-gradient(180deg,#0a1222 30%,transparent 75%),var(--hero-image) right bottom/auto 370px no-repeat,#0a1222}}

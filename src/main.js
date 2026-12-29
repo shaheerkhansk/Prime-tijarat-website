@@ -24,6 +24,7 @@ import dryPlain from "./assets/dry-plain.jpg";
 import milkTin from "./assets/milk-tin.jpg";
 import customPrinted from "./assets/custom-printed.jpg";
 import goldenTins from "./assets/golden-tins.jpg";
+import aboutHero from "./assets/about-hero.jpg";
 
 const image = {
   hero: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=2000&q=85",
@@ -96,7 +97,7 @@ function home() {
  ${ctaBand("Have a product in mind? Let's talk packaging.","Share your requirements and start a practical conversation about your next tin packaging order.")}`;
 }
 function about() {
- return `${pageHero("ABOUT PRIME TIJARAT","A partner in the business of packaging.","Prime Tijarat supplies tin packaging solutions to businesses across Pakistan.",image.production)}
+ return `${pageHero("ABOUT PRIME TIJARAT","A partner in the business of packaging.","Prime Tijarat supplies tin packaging solutions to businesses across Pakistan.",aboutHero).replace("with-photo","with-photo about-hero")}
  <section class="section-pad two-col"><div>${sectionHead("WHO WE ARE","Packaging supply, backed by manufacturing experience.")}</div><div class="prose"><p>Prime Tijarat is a B2B packaging supplier focused on helping businesses source tin containers for a range of product categories. We work with customers to understand the application, packaging format, quantity and presentation they require.</p><p>Our business is connected to Wahid Tin Containers, the parent manufacturing facility. This relationship informs our understanding of tin packaging and the practical considerations involved in taking a packaging requirement forward.</p><p>We believe a good supplier relationship is built on clear specifications, realistic expectations and consistent communication.</p></div></section>
  <section class="soft-section section-pad">${sectionHead("OUR APPROACH","Your product comes first.")}<div class="value-grid"><article><span>01</span><h3>Understand</h3><p>We start by understanding the product, intended use and order requirements.</p></article><article><span>02</span><h3>Explore</h3><p>We discuss suitable packaging formats, specifications and customization options.</p></article><article><span>03</span><h3>Coordinate</h3><p>We align on quotation details, artwork, quantities and next steps.</p></article></div></section>${ctaBand("Let's discuss what your business needs.","A clear brief is the best place to start.")}`;
 }
