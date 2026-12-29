@@ -81,3 +81,37 @@ img.brand-mark{background:#f4f6fa;border-radius:50%;padding:3px;height:44px;widt
 .page-hero.about-hero .lead{max-width:480px}
 .page-hero.with-photo.about-hero:before{background:linear-gradient(90deg,rgba(10,22,39,.75),rgba(10,22,39,.35) 45%,transparent 65%),var(--hero-image) right center/cover}
 @media(max-width:680px){.page-hero.about-hero{display:block;min-height:0;padding-bottom:300px}.page-hero.with-photo.about-hero:before{background:linear-gradient(180deg,#0a1222 30%,transparent 75%),var(--hero-image) right bottom/auto 370px no-repeat,#0a1222}}
+
+/* Minimal, Apple-inspired layer (remove this block to revert) */
+:root{--line:rgba(255,255,255,.09);--sf:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Inter,"DM Sans",Arial,sans-serif}
+body{background:#070b14;font-family:var(--sf)}
+h1,h2,h3,h4,.brand-copy strong,.hero h1,.page-hero h1,.intro-copy h2,.section-head h2,.split-copy h2,.two-col h2,.contact-layout h2,.form-intro h2,.cta-band h2,.product-card h3,.value-grid h3,.industry-grid h3{font-family:var(--sf)}
+.hero h1,.page-hero h1{letter-spacing:-.035em;font-weight:700;line-height:1.07}
+.intro-copy h2,.section-head h2,.split-copy h2,.two-col h2,.contact-layout h2{letter-spacing:-.025em;font-weight:700;line-height:1.15}
+.site-header{height:64px;background:rgba(7,11,20,.72);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px)}
+.main-nav>a{font-weight:500}.main-nav .nav-cta{border-radius:999px;padding:9px 16px}
+.eyebrow{font-size:12px;letter-spacing:.04em;font-weight:600;color:#93a5c4;margin-bottom:14px}
+.card-kicker,.value-grid article>span,.industry-grid article>span,.intro-label .vertical-line,.intro-label .muted,.hero-foot{display:none}
+.section-pad{padding-top:130px;padding-bottom:130px}
+.section-head{margin:0 auto 64px;text-align:center}.section-head>p:not(.eyebrow){margin:0 auto;font-size:17px;line-height:1.6}
+.intro-section{display:block;max-width:900px;margin:auto;text-align:center}
+.intro-copy>p{font-size:17px;line-height:1.6;margin-left:auto;margin-right:auto}
+.soft-section{background:#0b1120}
+.page-hero:not(.with-photo){background:transparent;text-align:center}
+.page-hero:not(.with-photo) h1,.page-hero:not(.with-photo) .lead{margin-left:auto;margin-right:auto}
+.button{padding:13px 22px;font-size:15px;font-weight:500;gap:10px}
+.text-link{font-size:15px;font-weight:500;color:#8fb8ff}.text-link b{font-weight:400}
+.product-grid{gap:20px}
+.product-item{border:0;border-radius:24px;box-shadow:none;background:#10182a}
+.product-card{background:transparent;text-align:center}
+.product-card-body{padding:28px 24px 20px}.product-card h3{font-size:22px;margin:0 0 10px}.product-card p{font-size:15px;line-height:1.5}.product-card .text-link{margin-top:18px}
+.product-image{height:270px}
+.wa-quote{margin:0 24px 26px;align-self:center;padding:11px 20px;border-radius:999px;font-weight:500;font-size:14px}
+.section-bottom{text-align:center;margin-top:48px}
+.value-grid{text-align:center;gap:20px}.value-grid article{border:0;background:#10182a;border-radius:24px;padding:36px 28px}.value-grid h3{margin:0 0 10px;font-size:21px}.value-grid p{font-size:15px;line-height:1.55}
+.split-section{background:#0b1120}.split-links .text-link{border:0;color:#8fb8ff;padding-bottom:6px}
+.cta-band{flex-direction:column;justify-content:center;text-align:center;background:#0b1120;padding-top:110px;padding-bottom:110px}.cta-band h2{margin-left:auto;margin-right:auto}.cta-band p:not(.eyebrow){font-size:17px;margin:0 auto}.cta-band .eyebrow{display:none}
+.inquiry-form input,.inquiry-form textarea,.inquiry-form select{border-radius:12px;font-size:16px}
+.floating-quote{box-shadow:0 8px 30px rgba(0,0,0,.45);font-weight:600}
+@media(max-width:680px){.site-header{height:64px}.main-nav{top:64px}.hero{height:calc(100svh - 64px)}.section-pad{padding-top:88px;padding-bottom:88px}.hero-content{text-align:center}.hero-actions{justify-content:center}.cta-band{align-items:center;padding-top:80px;padding-bottom:80px}}
+.page-hero:not(.with-photo)+.section-pad:not(.soft-section):not(.contact-layout){padding-top:10px}
